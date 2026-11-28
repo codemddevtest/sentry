@@ -1,0 +1,425 @@
+{
+  "base_sha": "985f64304a3d86d6b2528b33dc178274c6dc660e",
+  "change_source": "compare",
+  "changed_component_count": 5,
+  "changed_components": [
+    "[root]",
+    "src",
+    "static",
+    "tests",
+    "tools"
+  ],
+  "changed_file_count": 126,
+  "changed_function_count": 41,
+  "changed_functions": [
+    "annotationPinnedTable.AnnotationPinnedTableProps",
+    "connectScmBlock.RepoAccess",
+    "connectScmBlock.openConnectModal",
+    "connectScmModal.useConnectScmModalFromUrl",
+    "dataWidgetViewerModal.DataWidgetViewerModal",
+    "fields.prettifyParsedFunction",
+    "index.AppUrlModals",
+    "src.sentry.api.endpoints.organization_events_timeseries.OrganizationEventsTimeseriesEndpoint.get_event_stats",
+    "src.sentry.api.helpers.timeseries_cache.cache_candidate",
+    "src.sentry.api.helpers.timeseries_cache.update_result_with_cache",
+    "src.sentry.apidocs.hooks.custom_postprocessing_hook",
+    "src.sentry.apidocs.hooks.custom_preprocessing_hook",
+    "src.sentry.features.temporary.register_temporary_features",
+    "src.sentry.integrations.api.endpoints.organization_integration_request.OrganizationIntegrationRequestEndpoint.post",
+    "src.sentry.integrations.github_enterprise.integration.GitHubEnterpriseIntegrationProvider.post_install",
+    "src.sentry.notifications.notifications.organization_request.integration_request.IntegrationRequestNotification.get_context",
+    "src.sentry.search.eap.columns.FunctionDefinition.resolve",
+    "src.sentry.search.eap.resolver.SearchResolver.resolve_column",
+    "src.sentry.search.eap.resolver.SearchResolver.resolve_function",
+    "src.sentry.search.eap.trace_metrics.formulas._score_aggregate",
+    "src.sentry.search.eap.trace_metrics.formulas._score_count_column",
+    "src.sentry.snuba.entity_subscription.PerformanceSpansEAPRpcEntitySubscription.build_rpc_request",
+    "src.sentry.snuba.occurrences_rpc.Occurrences.run_grouped_timeseries_query",
+    "src.sentry.snuba.rpc_dataset_common.RPCBase.get_timeseries_query",
+    "src.sentry.snuba.rpc_dataset_common.RPCBase.run_timeseries_query",
+    "src.sentry.snuba.uptime_results.UptimeResults.run_timeseries_query",
+    "src.sentry.web.frontend.debug.debug_organization_integration_request.DebugOrganizationIntegrationRequestEmailView.get",
+    "timeSeriesWidgetVisualization.TimeSeriesWidgetVisualizationProps",
+    "timeseriesAnnotation.TimeseriesAnnotation",
+    "tools.api_guidelines.report_card.rules_not_in_baseline",
+    "tools.flake8_plugin._s015_msg",
+    "types.AnnotationItem",
+    "useAnnotationBand.renderAnnotationBandItem",
+    "useReplayCount.Props",
+    "virtualMetricNames.webVitalMetricName",
+    "virtualMetricNames.webVitalScoreAttribute",
+    "virtualMetricNames.webVitalScoreMetricName",
+    "virtualMetrics.VirtualTraceMetric",
+    "visualizationWidget.VisualizationWidgetContentProps",
+    "visualizationWidget.VisualizationWidgetProps",
+    "visualizationWidget.shouldMemoizeVisualizationWidget"
+  ],
+  "deploy_targets": [],
+  "head_sha": "8dd7ca92a1d8dc717eacb352d04ed38a68d91d42",
+  "impacted_test_count": 16,
+  "impacted_tests": [
+    "static/app/components/charts/bands/bucketAnnotations.spec.tsx",
+    "static/app/components/charts/bands/useAnnotationBand.spec.tsx",
+    "static/app/components/charts/useChartLayers.spec.tsx",
+    "static/packages/api/test/api-client/endpoints/replays.test.ts",
+    "tests/apidocs/test_hooks.py",
+    "tests/sentry/integrations/api/endpoints/test_organization_integration_request.py",
+    "tests/sentry/integrations/bitbucket/test_installed.py",
+    "tests/sentry/integrations/github_enterprise/test_integration.py",
+    "tests/sentry/integrations/slack/test_unfurl.py",
+    "tests/sentry/notifications/notifications/organization_request/test_integration_request.py",
+    "tests/sentry/search/eap/test_spans.py",
+    "tests/sentry/snuba/test_entity_subscriptions.py",
+    "tests/sentry/snuba/test_occurrences_rpc.py",
+    "tests/sentry/snuba/test_rpc_dataset_common.py",
+    "tests/sentry/testutils/pytest/test_openapi_responses.py",
+    "tests/snuba/api/endpoints/test_organization_events_timeseries_spans.py"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test; run the repository's full test suite.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/api/helpers/timeseries_cache.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/snuba/api/endpoints/test_organization_events_timeseries_spans.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/apidocs/hooks.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/apidocs/test_hooks.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/integrations/github_enterprise/integration.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/sentry/integrations/bitbucket/test_installed.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/notifications/notifications/organization_request/integration_request.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/sentry/notifications/notifications/organization_request/test_integration_request.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/search/eap/columns.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/sentry/integrations/slack/test_unfurl.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/search/eap/resolver.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/sentry/search/eap/test_spans.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/sentry/snuba/entity_subscription.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/sentry/snuba/test_entity_subscriptions.py"
+    },
+    {
+      "changed_file_count": 2,
+      "changed_files": [
+        "src/sentry/snuba/occurrences_rpc.py",
+        "src/sentry/snuba/rpc_dataset_common.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/sentry/snuba/test_occurrences_rpc.py"
+    },
+    {
+      "changed_file_count": 2,
+      "changed_files": [
+        "static/app/components/charts/annotations/timeseriesAnnotation.tsx",
+        "static/app/components/charts/useChartLayers.spec.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test",
+        "name_scan"
+      ],
+      "test_file": "static/app/components/charts/useChartLayers.spec.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "static/app/components/charts/annotations/types.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "static/app/components/charts/bands/bucketAnnotations.spec.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "static/app/components/charts/bands/useAnnotationBand.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "static/app/components/charts/bands/useAnnotationBand.spec.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "static/packages/api/test/api-client/endpoints/replays.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "static/packages/api/test/api-client/endpoints/replays.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/apidocs/test_hooks.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/apidocs/test_hooks.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/sentry/integrations/api/endpoints/test_organization_integration_request.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/sentry/integrations/api/endpoints/test_organization_integration_request.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/sentry/integrations/github_enterprise/test_integration.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/sentry/integrations/github_enterprise/test_integration.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/sentry/search/eap/test_spans.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/sentry/search/eap/test_spans.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/sentry/snuba/test_occurrences_rpc.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/sentry/snuba/test_occurrences_rpc.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/sentry/snuba/test_rpc_dataset_common.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/sentry/snuba/test_rpc_dataset_common.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/sentry/testutils/pytest/test_openapi_responses.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/sentry/testutils/pytest/test_openapi_responses.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/snuba/api/endpoints/test_organization_events_timeseries_spans.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/snuba/api/endpoints/test_organization_events_timeseries_spans.py"
+    }
+  ],
+  "unresolved_file_count": 95,
+  "unresolved_files": [
+    "src/sentry/api/base.py",
+    "src/sentry/api/endpoints/chunk.py",
+    "src/sentry/api/endpoints/dsn_lookup.py",
+    "src/sentry/api/endpoints/organization_events_timeseries.py",
+    "src/sentry/core/endpoints/organization_details.py",
+    "src/sentry/core/endpoints/organization_environments.py",
+    "src/sentry/core/endpoints/organization_member_details.py",
+    "src/sentry/core/endpoints/organization_member_index.py",
+    "src/sentry/core/endpoints/organization_projects.py",
+    "src/sentry/core/endpoints/organization_teams.py",
+    "src/sentry/core/endpoints/organization_user_teams.py",
+    "src/sentry/core/endpoints/scim/teams.py",
+    "src/sentry/core/endpoints/team_details.py",
+    "src/sentry/core/endpoints/team_members.py",
+    "src/sentry/core/endpoints/team_projects.py",
+    "src/sentry/dashboards/endpoints/organization_dashboard_details.py",
+    "src/sentry/dashboards/endpoints/organization_dashboard_revisions.py",
+    "src/sentry/dashboards/endpoints/organization_dashboards.py",
+    "src/sentry/discover/endpoints/discover_saved_queries.py",
+    "src/sentry/discover/endpoints/discover_saved_query_detail.py",
+    "src/sentry/features/temporary.py",
+    "src/sentry/integrations/api/endpoints/organization_code_mappings.py",
+    "src/sentry/integrations/api/endpoints/organization_config_integrations.py",
+    "src/sentry/integrations/api/endpoints/organization_integration_channel_validate.py",
+    "src/sentry/integrations/api/endpoints/organization_integration_channels.py",
+    "src/sentry/integrations/api/endpoints/organization_integration_details.py",
+    "src/sentry/integrations/api/endpoints/organization_integration_repos.py",
+    "src/sentry/integrations/api/endpoints/organization_integration_request.py",
+    "src/sentry/integrations/api/endpoints/organization_integrations_index.py",
+    "src/sentry/integrations/api/endpoints/organization_repositories.py",
+    "src/sentry/integrations/api/endpoints/organization_repository_commits.py",
+    "src/sentry/issues/endpoints/group_details.py",
+    "src/sentry/issues/endpoints/organization_group_search_views.py",
+    "src/sentry/monitors/endpoints/organization_monitor_details.py",
+    "src/sentry/releases/endpoints/organization_release_details.py",
+    "src/sentry/replays/endpoints/organization_replay_details.py",
+    "src/sentry/search/eap/spans/attributes.py",
+    "src/sentry/search/eap/trace_metrics/aggregates.py",
+    "src/sentry/search/eap/trace_metrics/formulas.py",
+    "src/sentry/search/eap/types.py",
+    "src/sentry/sentry_apps/api/endpoints/organization_sentry_apps.py",
+    "src/sentry/sentry_apps/api/endpoints/sentry_app_components.py",
+    "src/sentry/sentry_apps/api/endpoints/sentry_app_installations.py",
+    "src/sentry/snuba/uptime_results.py",
+    "src/sentry/web/frontend/debug/debug_organization_integration_request.py",
+    "src/sentry/workflow_engine/endpoints/organization_available_action_index.py",
+    "src/sentry/workflow_engine/endpoints/organization_detector_details.py",
+    "src/sentry/workflow_engine/endpoints/organization_workflow_details.py",
+    "static/app/components/charts/annotations/useAnnotationItems.tsx",
+    "static/app/components/charts/contextDrawer/annotationPinnedTable.tsx",
+    "static/app/components/charts/contextDrawer/annotationsPanel.spec.tsx",
+    "static/app/components/charts/contextDrawer/annotationsPanel.tsx",
+    "static/app/components/charts/contextDrawer/chartContextDrawer.tsx",
+    "static/app/components/charts/contextDrawer/useChartContextDrawer.spec.tsx",
+    "static/app/components/charts/markers/useAnnotationMarkers.spec.tsx",
+    "static/app/components/charts/markers/useAnnotationMarkers.tsx",
+    "static/app/components/droppedData/droppedDataFilterNote.spec.tsx",
+    "static/app/components/droppedData/droppedDataFilterNote.tsx",
+    "static/app/components/modals/dataWidgetViewerModal.spec.tsx",
+    "static/app/components/modals/dataWidgetViewerModal.tsx",
+    "static/app/utils/discover/fields.spec.tsx",
+    "static/app/utils/discover/fields.tsx",
+    "static/app/utils/replayCount/useReplayCount.spec.tsx",
+    "static/app/utils/replayCount/useReplayCount.tsx",
+    "static/app/utils/replayCount/useReplayCountForIssues.tsx",
+    "static/app/utils/replayCount/useReplayExists.tsx",
+    "static/app/views/dashboards/datasetConfig/utils/traceMetricsResponseTransforms.spec.tsx",
+    "static/app/views/dashboards/datasetConfig/utils/traceMetricsResponseTransforms.ts",
+    "static/app/views/dashboards/utils/webVitalTraceMetricFields.spec.tsx",
+    "static/app/views/dashboards/widgetBuilder/components/visualize/traceMetrics/metricSelectRow.spec.tsx",
+    "static/app/views/dashboards/widgetBuilder/utils/buildTraceMetricAggregate.spec.tsx",
+    "static/app/views/dashboards/widgetCard/visualizationWidget.spec.tsx",
+    "static/app/views/dashboards/widgetCard/visualizationWidget.tsx",
+    "static/app/views/dashboards/widgets/timeSeriesWidget/timeSeriesWidgetVisualization.stories.tsx",
+    "static/app/views/dashboards/widgets/timeSeriesWidget/timeSeriesWidgetVisualization.tsx",
+    "static/app/views/discover/results/chartFooter.spec.tsx",
+    "static/app/views/explore/logs/tables/logsInfiniteTable.spec.tsx",
+    "static/app/views/explore/metrics/virtualMetricNames.ts",
+    "static/app/views/explore/metrics/virtualMetrics.ts",
+    "static/app/views/explore/spans/charts/index.spec.tsx",
+    "static/app/views/issueDetails/groupReplays/groupReplays.spec.tsx",
+    "static/app/views/issueDetails/groupReplays/useReplaysFromIssue.tsx",
+    "static/app/views/organizationLayout/index.tsx",
+    "static/app/views/seerExplorer/components/connectScmBlock.spec.tsx",
+    "static/app/views/seerExplorer/components/connectScmBlock.tsx",
+    "static/app/views/seerExplorer/components/connectScmModal.spec.tsx",
+    "static/app/views/seerExplorer/components/connectScmModal.tsx",
+    "static/packages/api/lib/api-client/endpoints/replays.ts",
+    "tests/snuba/api/endpoints/test_organization_events_timeseries_trace_metrics.py",
+    "tests/snuba/api/endpoints/test_organization_events_trace_metrics.py",
+    "tests/tools/api_guidelines/test_report_card.py",
+    "tests/tools/api_guidelines/test_rules.py",
+    "tools/api_guidelines/report_card.py",
+    "tools/api_guidelines/rules.py",
+    "tools/flake8_plugin.py"
+  ]
+}
